@@ -1,6 +1,6 @@
 Welcome to the Python wiki!
 
-python3.9 -m venv Stdudy Session
+python3.9 -m venv StdudySession
 
 source StudySession/bin/activate
 
